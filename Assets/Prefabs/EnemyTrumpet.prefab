@@ -228,10 +228,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b008ae690c89c43dabe6f17d2b70f8cb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  X_sin_offset: 3
   X_sin_freq: 0.3
   X_floatStrength: 0.11
-  Y_sin_offset: 0.5
   Y_sin_freq: 1.5
   Y_floatStrength: 0.11
 --- !u!114 &114208473395792358
@@ -253,6 +251,8 @@ MonoBehaviour:
   projectile_used: {fileID: 1618161610838518, guid: 286dde5a594264afd8381c4be21b8108,
     type: 2}
   player: {fileID: 0}
+  death_explosion: {fileID: 198432991341627448, guid: a53d55ef207454558ae84745e74b3cf5,
+    type: 2}
   hit_points: 3
 --- !u!114 &114679974995136866
 MonoBehaviour:
@@ -265,10 +265,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b008ae690c89c43dabe6f17d2b70f8cb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  X_sin_offset: 0
   X_sin_freq: 1.13
   X_floatStrength: 0.2
-  Y_sin_offset: 0
   Y_sin_freq: 1
   Y_floatStrength: 0.15
 --- !u!198 &198117238010545180
