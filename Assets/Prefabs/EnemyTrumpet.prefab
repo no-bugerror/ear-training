@@ -254,6 +254,10 @@ MonoBehaviour:
   death_explosion: {fileID: 198432991341627448, guid: a53d55ef207454558ae84745e74b3cf5,
     type: 2}
   hit_points: 3
+  note_dur: 1
+  instrument_choices:
+  - {fileID: 1040968819485390, guid: 470170e70443141bd95e6780aa4e99c2, type: 2}
+  - {fileID: 0}
 --- !u!114 &114679974995136866
 MonoBehaviour:
   m_ObjectHideFlags: 1
