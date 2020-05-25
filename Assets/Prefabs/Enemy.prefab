@@ -495,6 +495,7 @@ MonoBehaviour:
   player: {fileID: 0}
   death_explosion: {fileID: 198432991341627448, guid: a53d55ef207454558ae84745e74b3cf5,
     type: 2}
+  note_spray: {fileID: 1643210245149440, guid: 5968895f237074182ac991558bbc12fb, type: 2}
   max_hp: 3
   hit_points: 3
   hp_slider: {fileID: 114951243604995358}
